@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="500" viewBox="0 0 1000 500"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="1000" height="500" fill="#fbfaf7"/>
+<text x="500" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 8: a dispatch through the dispatch memory, two of lisp.ma's</text>
+<text x="30" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="bold">the dispatch word</text>
+<text x="420" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="bold">dispatch memory</text>
+<text x="610" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="bold">where control goes</text>
+<rect x="30" y="90" width="330" height="46" rx="3" fill="#fff1c9" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="40" y="109" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">098  r7 &lt;- M[r10]</text>
+<text x="40" y="126" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#b5532c" font-weight="normal">; dispatch cartag</text>
+<text x="30" y="158" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">the result's bits 2..0, the tag,</text>
+<text x="30" y="174" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">ORed with the base 049</text>
+<line x1="360" y1="113" x2="416" y2="113" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="420" y="90" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="104" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">049</text>
+<text x="428" y="104" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">0</text>
+<text x="450" y="104" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0df</text>
+<rect x="420" y="112" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="126" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">04a</text>
+<text x="428" y="126" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">1</text>
+<text x="450" y="126" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 099</text>
+<rect x="420" y="134" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="148" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">04b</text>
+<text x="428" y="148" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">2</text>
+<text x="450" y="148" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0df</text>
+<rect x="420" y="156" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="170" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">04c</text>
+<text x="428" y="170" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">3</text>
+<text x="450" y="170" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0df</text>
+<rect x="420" y="178" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="192" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">04d</text>
+<text x="428" y="192" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">4</text>
+<text x="450" y="192" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 09f</text>
+<rect x="420" y="200" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="214" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">04e</text>
+<text x="428" y="214" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">5</text>
+<text x="450" y="214" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0df</text>
+<rect x="420" y="222" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="236" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">04f</text>
+<text x="428" y="236" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">6</text>
+<text x="450" y="236" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0df</text>
+<rect x="420" y="244" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="258" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">050</text>
+<text x="428" y="258" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">7</text>
+<text x="450" y="258" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0df</text>
+<path d="M 570 100 C 595 100 580 102 606 102" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 144 C 595 144 580 102 606 102" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 166 C 595 166 580 102 606 102" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 210 C 595 210 580 102 606 102" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 232 C 595 232 580 102 606 102" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 254 C 595 254 580 102 606 102" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<rect x="610" y="90" width="360" height="34" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="618" y="104" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="bold">0df  t_list</text>
+<text x="618" y="118" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="start" fill="#6b6a65" font-weight="normal">r9 &lt;- 66000; goto 0e6</text>
+<path d="M 570 122 C 595 122 580 148 606 148" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<rect x="610" y="136" width="360" height="34" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="618" y="150" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="bold">099  car_cons</text>
+<text x="618" y="164" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="start" fill="#6b6a65" font-weight="normal">r9 &lt;- r7 &gt;&gt; 1; goto 09a</text>
+<path d="M 570 188 C 595 188 580 194 606 194" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<rect x="610" y="182" width="360" height="34" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="618" y="196" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="bold">09f  car_sym</text>
+<text x="618" y="210" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="start" fill="#6b6a65" font-weight="normal">test r7 - 4; if NZ goto 0df else 0a0</text>
+<rect x="30" y="302" width="330" height="46" rx="3" fill="#fff1c9" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="40" y="321" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">0c5  r9 &lt;- r7 | r8</text>
+<text x="40" y="338" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#b5532c" font-weight="normal">; dispatch fixtag</text>
+<text x="30" y="370" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">the result's bits 2..0, the tag,</text>
+<text x="30" y="386" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">ORed with the base 059</text>
+<line x1="360" y1="325" x2="416" y2="325" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="420" y="302" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="316" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">059</text>
+<text x="428" y="316" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">0</text>
+<text x="450" y="316" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#b5532c" font-weight="normal">fall</text>
+<rect x="420" y="324" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="338" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">05a</text>
+<text x="428" y="338" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">1</text>
+<text x="450" y="338" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0e0</text>
+<rect x="420" y="346" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="360" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">05b</text>
+<text x="428" y="360" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">2</text>
+<text x="450" y="360" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0e0</text>
+<rect x="420" y="368" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="382" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">05c</text>
+<text x="428" y="382" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">3</text>
+<text x="450" y="382" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0e0</text>
+<rect x="420" y="390" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="404" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">05d</text>
+<text x="428" y="404" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">4</text>
+<text x="450" y="404" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0e0</text>
+<rect x="420" y="412" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="426" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">05e</text>
+<text x="428" y="426" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">5</text>
+<text x="450" y="426" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0e0</text>
+<rect x="420" y="434" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="448" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">05f</text>
+<text x="428" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">6</text>
+<text x="450" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0e0</text>
+<rect x="420" y="456" width="150" height="20" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="414" y="470" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">060</text>
+<text x="428" y="470" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">7</text>
+<text x="450" y="470" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="normal">jump 0e0</text>
+<path d="M 570 312 C 595 312 580 314 606 314" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<rect x="610" y="302" width="360" height="34" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="618" y="316" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="bold">0c6  the next word</text>
+<text x="618" y="330" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="start" fill="#6b6a65" font-weight="normal">test r0; ret</text>
+<path d="M 570 334 C 595 334 580 360 606 360" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 356 C 595 356 580 360 606 360" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 378 C 595 378 580 360 606 360" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 400 C 595 400 580 360 606 360" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 422 C 595 422 580 360 606 360" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 444 C 595 444 580 360 606 360" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<path d="M 570 466 C 595 466 580 360 606 360" fill="none" stroke="#6b6a65" stroke-width="1"/>
+<rect x="610" y="348" width="360" height="34" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="618" y="362" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#1d1d1b" font-weight="bold">0e0  t_num</text>
+<text x="618" y="376" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="start" fill="#6b6a65" font-weight="normal">r9 &lt;- 66018; goto 0e6</text>
+<text x="30" y="488" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">jump: goto the entry's address; call: and return after the dispatch; fall: go on to the next word, as if there were no dispatch</text>
+</svg>

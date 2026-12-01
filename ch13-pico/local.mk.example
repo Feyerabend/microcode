@@ -1,0 +1,11 @@
+# Paths for chapter 12 where the Raspberry Pi Pico extension for VS Code
+# installs the SDK and its tools. Copy to local.mk (not in git) and change
+# the versions to the ones in ~/.pico-sdk. Values from the environment or
+# the command line win over these.
+PICO ?= $(HOME)/.pico-sdk
+PICO_SDK_PATH ?= $(PICO)/sdk/2.2.0
+PICO_TOOLCHAIN_PATH ?= $(PICO)/toolchain/RISCV_ZCB_RPI_2_2_0_3
+PIOASM_DIR ?= $(PICO)/tools/2.2.0/pioasm
+PIOASM ?= $(PIOASM_DIR)/pioasm
+PICOTOOL_DIR ?= $(PICO)/picotool/2.2.0-a4/picotool
+NINJA ?= $(PICO)/ninja/v1.12.1/ninja

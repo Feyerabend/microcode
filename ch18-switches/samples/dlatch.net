@@ -1,0 +1,8 @@
+# a dynamic latch: one nmos and an inverter. While clk is 1 the switch is
+# closed and s follows D. When clk falls it opens, and s keeps its charge.
+input D
+input clk
+output q
+nmos clk D s
+pmos s vdd q
+nmos s q gnd

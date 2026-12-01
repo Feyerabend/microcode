@@ -1,0 +1,29 @@
+# multiply.pio-run: 13 x 11 and 255 x 255 on two state machines, the CPU
+# reading the product out of the counting machine with exec: mov isr, ~x
+# (a0c9) and push (8020); and starting it again with mov x, ~null (a02b).
+load build/multiply.piohex
+sm 0 program=pulses set_base=5 set_count=1
+sm 1 program=count in_base=5
+start 1
+start 0
+count 5
+tx 0 12
+tx 0 10
+run until 0 stalls
+say 13 x 11:
+rising
+exec 1 a0c9
+exec 1 8020
+rx 1
+cycles
+exec 1 a02b
+count 5
+tx 0 254
+tx 0 254
+run until 0 stalls
+say 255 x 255:
+rising
+exec 1 a0c9
+exec 1 8020
+rx 1
+cycles

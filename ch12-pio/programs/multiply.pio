@@ -1,0 +1,31 @@
+; multiply.pio: chapter 1's multiplication on PIO, which has no adder.
+;
+; PIO can count only down (JMP X-- and Y--) and only test for zero, so a
+; product is made the long way. 'pulses' writes a * b pulses on its SET pin,
+; and 'count' counts them on the same pin, down from all ones; the CPU then
+; executes 'mov isr, ~x' and 'push' on the counting machine to read the
+; count out, as pio_sm_exec does. Two state machines, one pin between them.
+; Each pulse is four cycles, and the counter's loop three, so it keeps up
+; even when the pin reaches it a cycle or two late, as on the chip, where
+; inputs pass through synchronisers.
+
+.program pulses
+    pull block              ; a - 1
+    mov isr, osr            ; ISR keeps it, to start each row again
+    pull block              ; b - 1
+    mov y, osr
+row:
+    mov x, isr
+column:
+    set pins, 1 [1]         ; one pulse: up for two cycles ...
+    set pins, 0             ; ... and down for two (this and the jmp)
+    jmp x-- column          ; a times (x from a - 1 down to 0)
+    jmp y-- row             ; b times; then back to the top, where the
+                            ; first pull stalls until the next pair
+
+.program count
+    mov x, ~null            ; all ones
+top:
+    wait 1 pin 0            ; a rising edge ...
+    wait 0 pin 0            ; ... and its fall
+    jmp x-- top             ; one down (x never reaches 0, so this always jumps)

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="900" height="330" fill="#fbfaf7"/>
+<text x="450" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 3: one microword, three encodings</text>
+<text x="30" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="bold">unencoded (counted, not built): a line per control signal</text>
+<text x="870" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#6b6a65" font-weight="normal">58 bits</text>
+<rect x="30" y="70" width="169" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="114.5" y="90" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">ALU ops</text>
+<rect x="199" y="70" width="104" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="251.0" y="90" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">A</text>
+<rect x="303" y="70" width="104" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="355.0" y="90" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">B</text>
+<rect x="407" y="70" width="104" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="459.0" y="90" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">dest</text>
+<rect x="511" y="70" width="91" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="556.5" y="90" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">cond</text>
+<rect x="602" y="70" width="91" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="647.5" y="90" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">next</text>
+<rect x="693" y="70" width="91" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="738.5" y="90" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">alt</text>
+<text x="30" y="152" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="bold">horizontal (chapters 1, 2): encoded fields, both successors</text>
+<text x="870" y="152" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#6b6a65" font-weight="normal">32 bits</text>
+<rect x="30" y="160" width="52" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="56.0" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">alu</text>
+<rect x="82" y="160" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="101.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">a</text>
+<rect x="121" y="160" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="140.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">b</text>
+<rect x="160" y="160" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="179.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">dest</text>
+<rect x="199" y="160" width="13" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="205.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">w</text>
+<rect x="212" y="160" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="231.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">cond</text>
+<rect x="251" y="160" width="13" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="257.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal"></text>
+<rect x="264" y="160" width="91" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="309.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">next</text>
+<rect x="355" y="160" width="91" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="400.5" y="180" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">alt</text>
+<text x="30" y="232" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="bold">vertical (-v): compute or branch, the next word implied</text>
+<text x="870" y="232" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#6b6a65" font-weight="normal">16 bits</text>
+<rect x="30" y="240" width="26" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="43.0" y="260" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">00</text>
+<rect x="56" y="240" width="52" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="82.0" y="260" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">alu</text>
+<rect x="108" y="240" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="127.5" y="260" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">a</text>
+<rect x="147" y="240" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="166.5" y="260" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">b</text>
+<rect x="186" y="240" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="205.5" y="260" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">dest</text>
+<rect x="225" y="240" width="13" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="231.5" y="260" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">w</text>
+<text x="30" y="277" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="start" fill="#1d1d1b" font-weight="bold"></text>
+<text x="870" y="277" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#6b6a65" font-weight="normal"></text>
+<rect x="30" y="285" width="26" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="43.0" y="305" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">01</text>
+<rect x="56" y="285" width="39" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="75.5" y="305" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">cond</text>
+<rect x="95" y="285" width="52" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="121.0" y="305" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal"></text>
+<rect x="147" y="285" width="91" height="30" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="192.5" y="305" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">target</text>
+<text x="870" y="315" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#b5532c" font-weight="normal">mul: 192 bits and 18 cycles horizontal, 144 bits and 31 cycles vertical</text>
+</svg>

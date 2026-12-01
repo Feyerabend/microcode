@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="420" viewBox="0 0 900 420"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="900" height="420" fill="#fbfaf7"/>
+<text x="450" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 4: fetch, dispatch, and back</text>
+<rect x="40" y="70" width="250" height="50" rx="3" fill="#fff1c9" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="165" y="92" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65" font-weight="normal">fetch:</text>
+<text x="165" y="110" font-family="Menlo, Consolas, monospace" font-size="13" text-anchor="middle" fill="#1d1d1b" font-weight="normal">op &lt;- M[pc]; dispatch</text>
+<line x1="290" y1="95" x2="368" y2="95" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="330" y="86" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">op</text>
+<text x="445" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" text-anchor="middle" fill="#b5532c" font-weight="normal">dispatch table</text>
+<rect x="370" y="70" width="150" height="28" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="445" y="89" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">0 halt</text>
+<rect x="370" y="100" width="150" height="28" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="445" y="119" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">1 push</text>
+<rect x="370" y="130" width="150" height="28" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="445" y="149" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">2 add</text>
+<rect x="370" y="160" width="150" height="28" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="445" y="179" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">3 sub</text>
+<rect x="370" y="190" width="150" height="28" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="445" y="209" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">…</text>
+<rect x="370" y="220" width="150" height="28" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="445" y="239" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">26 emit</text>
+<rect x="370" y="250" width="150" height="28" rx="0" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="445" y="269" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="middle" fill="#1d1d1b" font-weight="normal">else</text>
+<rect x="610" y="70" width="250" height="50" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="620" y="90" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">push:</text>
+<text x="620" y="108" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">pc &lt;- pc + 1 / a &lt;- M[pc] / …</text>
+<line x1="520" y1="114" x2="608" y2="95" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="610" y="132" width="250" height="50" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="620" y="152" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">add:</text>
+<text x="620" y="170" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">pc &lt;- pc + 1 / b &lt;- M[sp] / …</text>
+<line x1="520" y1="144" x2="608" y2="157" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="610" y="194" width="250" height="50" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="620" y="214" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">sub:</text>
+<text x="620" y="232" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">…</text>
+<line x1="520" y1="174" x2="608" y2="219" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="610" y="256" width="250" height="50" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="620" y="276" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">emit:</text>
+<text x="620" y="294" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">… / out a; goto fetch</text>
+<line x1="520" y1="234" x2="608" y2="281" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<rect x="610" y="318" width="250" height="50" rx="3" fill="#fff" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="620" y="338" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">bad:</text>
+<text x="620" y="356" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">halt 1 (chapter 5: a trap)</text>
+<line x1="520" y1="264" x2="608" y2="343" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<path d="M 860 120 C 890 120 890 395 830 395 L 120 395 C 80 395 60 160 100 122" fill="none" stroke="#1d1d1b" stroke-width="1.4" marker-end="url(#a)"/>
+<text x="470" y="388" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65" font-weight="normal">every instruction's microcode ends: goto fetch</text>
+<text x="165" y="160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65" font-weight="normal">M: the program, its stack,</text>
+<text x="165" y="177" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65" font-weight="normal">its memory and frames</text>
+</svg>

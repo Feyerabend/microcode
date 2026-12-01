@@ -1,0 +1,2 @@
+.string X "x"
+halt

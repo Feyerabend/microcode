@@ -1,0 +1,39 @@
+program                    instructions    cycles per instr.
+basal-countdown                     453      4156        9.2
+basal-extremes                      669     14330       21.4
+basal-hurkle                       2782     18150        6.5
+basal-table                        5948     69884       11.7
+enkel-bits                          417      6683       16.0
+enkel-bubble-sort                  2263     20973        9.3
+enkel-gcd-negative-num              147      1802       12.3
+enkel-hanoi                         802      6052        7.5
+enkel-recursive-factorial           197      2745       13.9
+enkel-sieve                        9141     73549        8.0
+fib                              218910   1751861        8.0
+all                              241729   1970185        8.2
+
+instruction     count  share    cycles    each  of time
+LOAD            56315  23.3%    450520     8.0    22.9%
+PUSH            52169  21.6%    313014     6.0    15.9%
+CALL            22283   9.2%    289679    13.0    14.7%
+RET             22283   9.2%    222830    10.0    11.3%
+JZ              23351   9.7%    175015     7.5     8.9%
+LT              23069   9.5%    161483     7.0     8.2%
+SUB             22234   9.2%    155638     7.0     7.9%
+ADD             12561   5.2%     87927     7.0     4.5%
+MOD               187   0.1%     28787   153.9     1.5%
+PRINT              73   0.0%     23645   323.9     1.2%
+DIV               114   0.0%     17961   157.6     0.9%
+LOADM            2870   1.2%     17220     6.0     0.9%
+STOREM           1047   0.4%      8376     8.0     0.4%
+EMIT             1207   0.5%      6035     5.0     0.3%
+EQ                475   0.2%      3325     7.0     0.2%
+MUL               116   0.0%      2421    20.9     0.1%
+SWAP              251   0.1%      1757     7.0     0.1%
+JMP               575   0.2%      1725     3.0     0.1%
+STORE             215   0.1%      1720     8.0     0.1%
+DROP              294   0.1%       882     3.0     0.0%
+AND                27   0.0%       189     7.0     0.0%
+HALT               11   0.0%        22     2.0     0.0%
+OR                  1   0.0%         7     7.0     0.0%
+XOR                 1   0.0%         7     7.0     0.0%

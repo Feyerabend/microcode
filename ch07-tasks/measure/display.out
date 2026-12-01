@@ -1,0 +1,21 @@
+program        line    cycles  emulator  display  slower  late
+fib            none   2802641    100.0%     0.0%    1.00     0
+fib            1792   3036475     92.3%     7.7%    1.08     0
+fib             896   3312891     84.6%    15.4%    1.18     0
+fib             448   4050312     69.2%    30.8%    1.45     0
+fib             299   5204968     53.8%    46.2%    1.86     0
+fib             224   7300103     38.4%    61.6%    2.60     0
+enkel-sieve    none    111768    100.0%     0.0%    1.00     0
+enkel-sieve    1792    121074     92.3%     7.7%    1.08     0
+enkel-sieve     896    132114     84.6%    15.4%    1.18     0
+enkel-sieve     448    161508     69.2%    30.8%    1.45     0
+enkel-sieve     299    207600     53.8%    46.2%    1.86     0
+enkel-sieve     224    291171     38.4%    61.6%    2.61     0
+
+emulator           program          late  longest wait
+as it is           basal-extremes      0            24
+as it is           fib                 0            23
+no task in divu    basal-extremes   1618           210
+no task in divu    fib                58           142
+no task at fetch   basal-extremes   1154           361
+no task at fetch   fib             475342       2802048

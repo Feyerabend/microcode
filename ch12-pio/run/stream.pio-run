@@ -1,0 +1,16 @@
+# stream.pio-run: the state machine executes what the CPU writes. Each FIFO
+# word is two instructions, the low half first (out shifting right,
+# autopull at 32).
+load build/stream.piohex
+sm 0 program=stream set_base=3 set_count=1 out_shift=right autopull=32
+# set pins, 1 [3] (e301), then set pins, 0 [1] (e100): 4 cycles up, 2 down
+tx 0 0xe100e301
+# set x, 5 (e025), then mov isr, x (a0c1)
+tx 0 0xa0c1e025
+# push (8020), then set pins, 1 (e001)
+tx 0 0xe0018020
+start 0
+trace 8
+run 24
+trace 0
+rx 0

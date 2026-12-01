@@ -1,0 +1,14 @@
+# mul.hex: r2 <- r0 * r1, by shifting and adding.
+#
+# The multiplier r1 is shifted right one bit at a time; each bit that
+# falls out (the carry) decides whether the multiplicand r0, shifted
+# left as many times, is added into the product r2. The loop stops as
+# soon as r1 is zero, so it takes as many turns as r1 has bits.
+#
+#  word        addr  what it does
+90140080     # 00    r2 <- 0;                      goto 01
+02008105     # 01    test r1;                      if Z goto 05 else 02
+820d8203     # 02    r1 <- r1 >> 1;                if C goto 03 else 04
+24140200     # 03    r2 <- r2 + r0;                goto 04
+70040080     # 04    r0 <- r0 << 1;                goto 01
+00038000     # 05    halt

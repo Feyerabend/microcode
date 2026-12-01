@@ -1,0 +1,6 @@
+                         LUT4  carry  flops  BRAM  levels
+grow cpu, / and %        9397   2019   2772     0    2241
+grow cpu, 32-cycle /     8761   1001   2909     0    1567
+micro, ROM in BRAM       2128    155   1120     4     456
+micro, ROM as logic      3023    155   1174     0     538
+micro, writable          2415    155   1445     4     521

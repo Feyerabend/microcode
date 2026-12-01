@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="900" height="330" fill="#fbfaf7"/>
+<text x="450" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 17: the slowest cycle, from the clock's edge to the last D, gate by gate</text>
+<line x1="40.0" y1="50" x2="40.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="40.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">0</text>
+<line x1="97.5" y1="50" x2="97.5" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="97.5" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">5</text>
+<line x1="155.0" y1="50" x2="155.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="155.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">10</text>
+<line x1="212.5" y1="50" x2="212.5" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="212.5" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">15</text>
+<line x1="270.0" y1="50" x2="270.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="270.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">20</text>
+<line x1="327.5" y1="50" x2="327.5" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="327.5" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">25</text>
+<line x1="385.0" y1="50" x2="385.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="385.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">30</text>
+<line x1="442.5" y1="50" x2="442.5" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="442.5" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">35</text>
+<line x1="500.0" y1="50" x2="500.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="500.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">40</text>
+<line x1="557.5" y1="50" x2="557.5" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="557.5" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">45</text>
+<line x1="615.0" y1="50" x2="615.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="615.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">50</text>
+<line x1="672.5" y1="50" x2="672.5" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="672.5" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">55</text>
+<line x1="730.0" y1="50" x2="730.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="730.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">60</text>
+<line x1="787.5" y1="50" x2="787.5" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="787.5" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">65</text>
+<line x1="845.0" y1="50" x2="845.0" y2="292" stroke="#d9d5cb" stroke-width="1"/>
+<text x="845.0" y="308" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">70</text>
+<text x="845.0" y="322" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#6b6a65" font-weight="normal">gate delays after the edge</text>
+<text x="40" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">slow.ma, cycle 2: test r1 - r2 with r1 = r2 = ffff</text>
+<rect x="40.0" y="80" width="34.5" height="26" rx="0" fill="#d4cfc4" stroke="#fbfaf7" stroke-width="1"/>
+<text x="57.25" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">upc</text>
+<rect x="74.5" y="80" width="23.0" height="26" rx="0" fill="#5f86d6" stroke="#fbfaf7" stroke-width="1"/>
+<text x="86.0" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">A</text>
+<rect x="97.5" y="80" width="69.0" height="26" rx="0" fill="#8fb0e8" stroke="#fbfaf7" stroke-width="1"/>
+<text x="132.0" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">read</text>
+<rect x="166.5" y="80" width="34.5" height="26" rx="0" fill="#c9d6ef" stroke="#fbfaf7" stroke-width="1"/>
+<text x="183.75" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">y in</text>
+<rect x="201.0" y="80" width="368.0" height="26" rx="0" fill="#b5532c" stroke="#fbfaf7" stroke-width="1"/>
+<text x="385.0" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">the adder</text>
+<rect x="569.0" y="80" width="46.0" height="26" rx="0" fill="#e3a184" stroke="#fbfaf7" stroke-width="1"/>
+<text x="592.0" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">result</text>
+<rect x="615.0" y="80" width="46.0" height="26" rx="0" fill="#c2659f" stroke="#fbfaf7" stroke-width="1"/>
+<text x="638.0" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">z</text>
+<rect x="661.0" y="80" width="46.0" height="26" rx="0" fill="#3f9e86" stroke="#fbfaf7" stroke-width="1"/>
+<text x="684.0" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">take</text>
+<rect x="707.0" y="80" width="34.5" height="26" rx="0" fill="#5f86d6" stroke="#fbfaf7" stroke-width="1"/>
+<text x="724.25" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">B</text>
+<rect x="741.5" y="80" width="11.5" height="26" rx="0" fill="#d4cfc4" stroke="#fbfaf7" stroke-width="1"/>
+<text x="747.25" y="97" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">D</text>
+<line x1="753.0" y1="76" x2="753.0" y2="130" stroke="#b5532c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="749.0" y="130" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="end" fill="#b5532c" font-weight="normal">62: the last D at 61, the fastest clock that runs right</text>
+<line x1="799.0" y1="76" x2="799.0" y2="144" stroke="#6b6a65" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="795.0" y="144" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">66: longest path, by hand</text>
+<text x="40" y="192" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">mul.ma, cycle 17: test r1; if Z</text>
+<rect x="40.0" y="202" width="46.0" height="26" rx="0" fill="#d4cfc4" stroke="#fbfaf7" stroke-width="1"/>
+<text x="63.0" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">upc</text>
+<rect x="86.0" y="202" width="46.0" height="26" rx="0" fill="#5f86d6" stroke="#fbfaf7" stroke-width="1"/>
+<text x="109.0" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">A</text>
+<rect x="132.0" y="202" width="69.0" height="26" rx="0" fill="#8fb0e8" stroke="#fbfaf7" stroke-width="1"/>
+<text x="166.5" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">read</text>
+<rect x="201.0" y="202" width="57.5" height="26" rx="0" fill="#e3a184" stroke="#fbfaf7" stroke-width="1"/>
+<text x="229.75" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">result</text>
+<rect x="258.5" y="202" width="46.0" height="26" rx="0" fill="#c2659f" stroke="#fbfaf7" stroke-width="1"/>
+<text x="281.5" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">z</text>
+<rect x="304.5" y="202" width="46.0" height="26" rx="0" fill="#3f9e86" stroke="#fbfaf7" stroke-width="1"/>
+<text x="327.5" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">take</text>
+<rect x="350.5" y="202" width="46.0" height="26" rx="0" fill="#5f86d6" stroke="#fbfaf7" stroke-width="1"/>
+<text x="373.5" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#ffffff" font-weight="normal">B</text>
+<rect x="396.5" y="202" width="11.5" height="26" rx="0" fill="#d4cfc4" stroke="#fbfaf7" stroke-width="1"/>
+<text x="402.25" y="219" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">D</text>
+<line x1="408.0" y1="198" x2="408.0" y2="252" stroke="#b5532c" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="404.0" y="252" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="end" fill="#b5532c" font-weight="normal">32: the last D at 31, the fastest clock</text>
+<line x1="776.0" y1="198" x2="776.0" y2="266" stroke="#6b6a65" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="772.0" y="266" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="end" fill="#6b6a65" font-weight="normal">64: longest path, by hand</text>
+<text x="40" y="322" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">A and B: chapter 15's matrices; read: x = r[a], y = r[b]; y in: y, ~y or 0 into the adder</text>
+</svg>

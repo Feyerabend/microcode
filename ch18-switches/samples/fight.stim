@@ -1,0 +1,7 @@
+at 0 set a 0
+at 0 set b 0
+at 10 print y
+at 20 set b 1
+at 30 print y
+at 40 set a 1
+at 50 print y

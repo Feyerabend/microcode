@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="652" viewBox="0 0 900 652"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="900" height="652" fill="#fbfaf7"/>
+<text x="450" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 16: when D changes against the clock's edge, in the master-slave flip-flop</text>
+<text x="30" y="56" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">D 2 before the edge: Q takes the new 1, at +2</text>
+<text x="30" y="84" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">clk</text>
+<path d="M 110 84 L 262 84 L 262 70 L 832 70" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="109" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">D</text>
+<path d="M 110 109 L 186 109 L 186 95 L 832 95" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="134" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">nclk</text>
+<path d="M 110 120 L 300 120 L 300 134 L 832 134" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="159" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">m</text>
+<path d="M 110 159 L 262 159 L 262 145 L 832 145" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="184" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">mn</text>
+<path d="M 110 170 L 300 170 L 300 184 L 832 184" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="209" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">Q</text>
+<path d="M 110 209 L 338 209 L 338 195 L 832 195" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<line x1="262" y1="66" x2="262" y2="218" stroke="#b5532c" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="30" y="252" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#b5532c" font-weight="bold">D at the edge: the latches fight, and Q never settles</text>
+<text x="30" y="280" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">clk</text>
+<path d="M 110 280 L 262 280 L 262 266 L 832 266" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="305" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">D</text>
+<path d="M 110 305 L 262 305 L 262 291 L 832 291" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="330" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">nclk</text>
+<path d="M 110 316 L 300 316 L 300 330 L 832 330" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="355" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">m</text>
+<path d="M 110 355 L 338 355 L 338 341 L 376 341 L 376 355 L 414 355 L 414 341 L 452 341 L 452 355 L 490 355 L 490 341 L 528 341 L 528 355 L 566 355 L 566 341 L 604 341 L 604 355 L 642 355 L 642 341 L 680 341 L 680 355 L 718 355 L 718 341 L 756 341 L 756 355 L 794 355 L 794 341 L 832 341" fill="none" stroke="#b5532c" stroke-width="1.5"/>
+<text x="30" y="380" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">mn</text>
+<path d="M 110 366 L 376 366 L 376 380 L 414 380 L 414 366 L 452 366 L 452 380 L 490 380 L 490 366 L 528 366 L 528 380 L 566 380 L 566 366 L 604 366 L 604 380 L 642 380 L 642 366 L 680 366 L 680 380 L 718 380 L 718 366 L 756 366 L 756 380 L 794 380 L 794 366 L 832 366" fill="none" stroke="#b5532c" stroke-width="1.5"/>
+<text x="30" y="405" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">Q</text>
+<path d="M 110 405 L 414 405 L 414 391 L 452 391 L 452 405 L 490 405 L 490 391 L 528 391 L 528 405 L 566 405 L 566 391 L 604 391 L 604 405 L 642 405 L 642 391 L 680 391 L 680 405 L 718 405 L 718 391 L 756 391 L 756 405 L 794 405 L 794 391 L 832 391" fill="none" stroke="#b5532c" stroke-width="1.5"/>
+<line x1="262" y1="262" x2="262" y2="414" stroke="#b5532c" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="30" y="448" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="bold">D 1 after the edge: Q keeps the old 0</text>
+<text x="30" y="476" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">clk</text>
+<path d="M 110 476 L 262 476 L 262 462 L 832 462" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="501" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">D</text>
+<path d="M 110 501 L 300 501 L 300 487 L 832 487" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="526" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">nclk</text>
+<path d="M 110 512 L 300 512 L 300 526 L 832 526" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="551" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">m</text>
+<path d="M 110 551 L 832 551" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="576" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">mn</text>
+<path d="M 110 562 L 832 562" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<text x="30" y="601" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">Q</text>
+<path d="M 110 601 L 832 601" fill="none" stroke="#1d1d1b" stroke-width="1.5"/>
+<line x1="262" y1="458" x2="262" y2="610" stroke="#b5532c" stroke-width="1" stroke-dasharray="3 3"/>
+<text x="110" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">96</text>
+<text x="186" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">98</text>
+<text x="262" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">100</text>
+<text x="338" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">102</text>
+<text x="414" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">104</text>
+<text x="490" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">106</text>
+<text x="566" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">108</text>
+<text x="642" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">110</text>
+<text x="718" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">112</text>
+<text x="794" y="622" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">114</text>
+<text x="832" y="622" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#6b6a65" font-weight="normal">time</text>
+</svg>

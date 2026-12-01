@@ -1,0 +1,545 @@
+000  1009400040010fff  r2 <- 69631; goto 001
+001  100fc00080010fff  r15 <- 69631; goto 002
+002  1009c000c0011000  r3 <- 69632; goto 003
+003  100a400100011100  r4 <- 69888; goto 004
+004  9000c00140000000  r1 <- 0; goto 005
+005  3102c30183380000  r5 <- r1 - r0; if C goto 033 else 006; task
+006  0104d901c0061400  r9 <- M[r1]; dispatch @000:5:0:wc
+007  3100030203500000  test r1 - r0; if C goto 035 else 008
+008  0105500240000000  r10 <- M[r1]; goto 009
+009  a100cb0000000000  r1 <- r1 + 1; ret
+00a  31000302c3500000  test r1 - r0; if C goto 035 else 00b
+00b  0105500300000000  r10 <- M[r1]; goto 00c
+00c  3a00030343600000  test r10 - r0; if C goto 036 else 00d
+00d  a100cb0000000000  r1 <- r1 + 1; ret
+00e  32f00103c3800000  test r2 - r15; if Z goto 038 else 00f
+00f  0203500400000000  r6 <- M[r2]; goto 010
+010  b2014b0000000000  r2 <- r2 - 1; ret
+011  32f0010483800000  test r2 - r15; if Z goto 038 else 012
+012  0203d004c0000000  r7 <- M[r2]; goto 013
+013  b201400500000000  r2 <- r2 - 1; goto 014
+014  32f0010543800000  test r2 - r15; if Z goto 038 else 015
+015  02035b0000000000  r6 <- M[r2]; ret
+016  90064005c0000000  r12 <- 0; goto 017
+017  100ec00600000020  r13 <- 32; goto 018
+018  7c06430642000000  r12 <- r12 << 1; if C goto 020 else 019
+019  7b05c40681b00000  r11 <- r11 << 1; if NC goto 01b else 01a
+01a  ac064006c0000000  r12 <- r12 + 1; goto 01b
+01b  3c70040701e00000  test r12 - r7; if NC goto 01e else 01c
+01c  3c76400740000000  r12 <- r12 - r7; goto 01d
+01d  ab05c00780000000  r11 <- r11 + 1; goto 01e
+01e  bd06c207c1880000  r13 <- r13 - 1; if NZ goto 018 else 01f; task
+01f  00000b0000000000  test r0; ret
+020  7b05c40842200000  r11 <- r11 << 1; if NC goto 022 else 021
+021  ac06400880000000  r12 <- r12 + 1; goto 022
+022  3c764008c0000000  r12 <- r12 - r7; goto 023
+023  ab05c00780000000  r11 <- r11 + 1; goto 01e
+024  100cc00940011300  r9 <- 70400; goto 025
+025  100bc0098000000a  r7 <- 10; goto 026
+026  00000a09c1600000  test r0; call 016
+027  2c0e400a00000030  r12 <- r12 + 48; goto 028
+028  09c0200a40000000  M[r9] <- r12; goto 029
+029  a904c00a80000000  r9 <- r9 + 1; goto 02a
+02a  0b00020ac2680000  test r11; if NZ goto 026 else 02b; task
+02b  00000b0000000000  test r0; ret
+02c  0805510b42f00000  r10 <- M[r8]; if Z goto 02f else 02d
+02d  01a0300b80000000  err r10; goto 02e
+02e  a804400b00080000  r8 <- r8 + 1; goto 02c; task
+02f  00000b0000000000  test r0; ret
+030  3208010c437110ff  test r2 - 69887; if Z goto 037 else 031
+031  a201400c80000000  r2 <- r2 + 1; goto 032
+032  0260200140000000  M[r2] <- r6; goto 005
+033  100c40100001131c  r8 <- 70428; goto 040
+034  100c40100001133b  r8 <- 70459; goto 040
+035  100c40100001134f  r8 <- 70479; goto 040
+036  100c40100001135f  r8 <- 70495; goto 040
+037  100c401000011373  r8 <- 70515; goto 040
+038  100c401000011382  r8 <- 70530; goto 040
+039  100c401000011392  r8 <- 70546; goto 040
+03a  100c4010000113a0  r8 <- 70560; goto 040
+03b  100c4010000113b5  r8 <- 70581; goto 040
+03c  100c4010000113cb  r8 <- 70603; goto 040
+03d  100c4010000113df  r8 <- 70623; goto 040
+03e  100c4010000113f0  r8 <- 70640; goto 040
+03f  100c401000011407  r8 <- 70663; goto 040
+040  1086c01040000000  r13 <- b r8; goto 041
+041  100c4a1082c11310  r8 <- 70416; call 02c
+042  10d44a10c2c00000  r8 <- b r13; call 02c
+043  100c4a1102c11317  r8 <- 70423; call 02c
+044  2505ca1142400000  r11 <- r5 + r0; call 024
+045  b904c01180000000  r9 <- r9 - 1; goto 046
+046  09055011c0000000  r10 <- M[r9]; goto 047
+047  01a0301200000000  err r10; goto 048
+048  3908021244591300  test r9 - 70400; if NZ goto 045 else 049; task
+049  010830128000000a  err 10; goto 04a
+04a  00000f0000000001  halt 1
+04b  00000f0000000000  halt
+04c  a100ca1340700000  r1 <- r1 + 1; call 007
+04d  10a3400c00000000  r6 <- b r10; goto 030
+04e  a100ca13c1100000  r1 <- r1 + 1; call 011
+04f  2673401400000000  r6 <- r6 + r7; goto 050
+050  0260200140000000  M[r2] <- r6; goto 005
+051  a100ca1481100000  r1 <- r1 + 1; call 011
+052  36734014c0000000  r6 <- r6 - r7; goto 053
+053  0260200140000000  M[r2] <- r6; goto 005
+054  a100ca1541100000  r1 <- r1 + 1; call 011
+055  4673401580000000  r6 <- r6 & r7; goto 056
+056  0260200140000000  M[r2] <- r6; goto 005
+057  a100ca1601100000  r1 <- r1 + 1; call 011
+058  5673401640000000  r6 <- r6 | r7; goto 059
+059  0260200140000000  M[r2] <- r6; goto 005
+05a  a100ca16c1100000  r1 <- r1 + 1; call 011
+05b  6673401700000000  r6 <- r6 ^ r7; goto 05c
+05c  0260200140000000  M[r2] <- r6; goto 005
+05d  a100ca1781100000  r1 <- r1 + 1; call 011
+05e  36700717c6000000  test r6 - r7; if LT goto 060 else 05f
+05f  0208200140000000  M[r2] <- 0; goto 005
+060  0208200140000001  M[r2] <- 1; goto 005
+061  a100ca1881100000  r1 <- r1 + 1; call 011
+062  36700117c6000000  test r6 - r7; if Z goto 060 else 05f
+063  a100ca1901100000  r1 <- r1 + 1; call 011
+064  9004401940000000  r8 <- 0; goto 065
+065  0700011986900000  test r7; if Z goto 069 else 066
+066  8703c419c6800000  r7 <- r7 >> 1; if NC goto 068 else 067
+067  2864401a00000000  r8 <- r8 + r6; goto 068
+068  7603401940080000  r6 <- r6 << 1; goto 065; task
+069  0280200140000000  M[r2] <- r8; goto 005
+06a  9007401b00000000  r14 <- 0; goto 06c
+06b  100f401b00000001  r14 <- 1; goto 06c
+06c  a100ca1b41100000  r1 <- r1 + 1; call 011
+06d  0700011b83d00000  test r7; if Z goto 03d else 06e
+06e  1065c01bc0000000  r11 <- b r6; goto 06f
+06f  6b70061c07100000  test r11 ^ r7; if NN goto 071 else 070
+070  5e0f401c40000002  r14 <- r14 | 2; goto 071
+071  0b00061c87500000  test r11; if NN goto 075 else 072
+072  5e0f401cc0000004  r14 <- r14 | 4; goto 073
+073  cb05c01d00000000  r11 <- ~r11; goto 074
+074  ab05c01d40000000  r11 <- r11 + 1; goto 075
+075  0700061d87800000  test r7; if NN goto 078 else 076
+076  c703c01dc0000000  r7 <- ~r7; goto 077
+077  a703c01e00000000  r7 <- r7 + 1; goto 078
+078  00000a1e41600000  test r0; call 016
+079  4e08021e87e00001  test r14 & 1; if NZ goto 07e else 07a
+07a  4e08011ec7d00002  test r14 & 2; if Z goto 07d else 07b
+07b  cb05c01f00000000  r11 <- ~r11; goto 07c
+07c  ab05c01f40000000  r11 <- r11 + 1; goto 07d
+07d  02b0200140000000  M[r2] <- r11; goto 005
+07e  4e08011fc8100004  test r14 & 4; if Z goto 081 else 07f
+07f  cc06402000000000  r12 <- ~r12; goto 080
+080  ac06402040000000  r12 <- r12 + 1; goto 081
+081  02c0200140000000  M[r2] <- r12; goto 005
+082  a100ca20c0e00000  r1 <- r1 + 1; call 00e
+083  0600062108700000  test r6; if NN goto 087 else 084
+084  000830214000002d  out 45; goto 085
+085  c603402180000000  r6 <- ~r6; goto 086
+086  a6034021c0000000  r6 <- r6 + 1; goto 087
+087  1065ca2202400000  r11 <- b r6; call 024
+088  b904c02240000000  r9 <- r9 - 1; goto 089
+089  0905502280000000  r10 <- M[r9]; goto 08a
+08a  00a03022c0000000  out r10; goto 08b
+08b  3908022308891300  test r9 - 70400; if NZ goto 088 else 08c; task
+08c  000830014000000a  out 10; goto 005
+08d  a100ca2380a00000  r1 <- r1 + 1; call 00a
+08e  10a0c00140000000  r1 <- b r10; goto 005
+08f  a100ca2400a00000  r1 <- r1 + 1; call 00a
+090  00000a2440e00000  test r0; call 00e
+091  0600022480500000  test r6; if NZ goto 005 else 092
+092  10a0c00140000000  r1 <- b r10; goto 005
+093  a100c02500000000  r1 <- r1 + 1; goto 094
+094  32f0012543800000  test r2 - r15; if Z goto 038 else 095
+095  0203500c00000000  r6 <- M[r2]; goto 030
+096  a100c025c0000000  r1 <- r1 + 1; goto 097
+097  32f0012603800000  test r2 - r15; if Z goto 038 else 098
+098  b201400140000000  r2 <- r2 - 1; goto 005
+099  a100ca2681100000  r1 <- r1 + 1; call 011
+09a  02702026c0000000  M[r2] <- r7; goto 09b
+09b  a201402700000000  r2 <- r2 + 1; goto 09c
+09c  0260200140000000  M[r2] <- r6; goto 005
+09d  a100ca2781100000  r1 <- r1 + 1; call 011
+09e  a2014027c0000000  r2 <- r2 + 1; goto 09f
+09f  0270200c00000000  M[r2] <- r7; goto 030
+0a0  a100ca2841100000  r1 <- r1 + 1; call 011
+0a1  1074402880000000  r8 <- b r7; goto 0a2
+0a2  1063c028c0000000  r7 <- b r6; goto 0a3
+0a3  b204c02900000000  r9 <- r2 - 1; goto 0a4
+0a4  39f0012943800000  test r9 - r15; if Z goto 038 else 0a5
+0a5  0903502980000000  r6 <- M[r9]; goto 0a6
+0a6  09702029c0000000  M[r9] <- r7; goto 0a7
+0a7  0280202a00000000  M[r2] <- r8; goto 0a8
+0a8  a201402a40000000  r2 <- r2 + 1; goto 0a9
+0a9  0260200140000000  M[r2] <- r6; goto 005
+0aa  a100ca2ac0700000  r1 <- r1 + 1; call 007
+0ab  0a00052b03900000  test r10; if N goto 039 else 0ac
+0ac  23a4c02b40000000  r9 <- r3 + r10; goto 0ad
+0ad  3290042b83900000  test r2 - r9; if NC goto 039 else 0ae
+0ae  0903500c00000000  r6 <- M[r9]; goto 030
+0af  a100ca2c00700000  r1 <- r1 + 1; call 007
+0b0  00000a2c40e00000  test r0; call 00e
+0b1  0a00052c83900000  test r10; if N goto 039 else 0b2
+0b2  23a4c02cc0000000  r9 <- r3 + r10; goto 0b3
+0b3  3290042d03900000  test r2 - r9; if NC goto 039 else 0b4
+0b4  0960200140000000  M[r9] <- r6; goto 005
+0b5  a100ca2d80a00000  r1 <- r1 + 1; call 00a
+0b6  10a4402dc0000000  r8 <- b r10; goto 0b7
+0b7  00000a2e00700000  test r0; call 007
+0b8  0a00052e43a00000  test r10; if N goto 03a else 0b9
+0b9  32f4c02e80000000  r9 <- r2 - r15; goto 0ba
+0ba  39a0042ec3a00000  test r9 - r10; if NC goto 03a else 0bb
+0bb  3408012f03b11300  test r4 - 70400; if Z goto 03b else 0bc
+0bc  0410202f40000000  M[r4] <- r1; goto 0bd
+0bd  a402402f80000000  r4 <- r4 + 1; goto 0be
+0be  0430202fc0000000  M[r4] <- r3; goto 0bf
+0bf  a402403000000000  r4 <- r4 + 1; goto 0c0
+0c0  32a7c03040000000  r15 <- r2 - r10; goto 0c1
+0c1  af01c03080000000  r3 <- r15 + 1; goto 0c2
+0c2  1080c00140000000  r1 <- b r8; goto 005
+0c3  3408013103c11100  test r4 - 69888; if Z goto 03c else 0c4
+0c4  00000a3140e00000  test r0; call 00e
+0c5  10f1403180000000  r2 <- b r15; goto 0c6
+0c6  b4024031c0000000  r4 <- r4 - 1; goto 0c7
+0c7  0401d03200000000  r3 <- M[r4]; goto 0c8
+0c8  b402403240000000  r4 <- r4 - 1; goto 0c9
+0c9  0400d03280000000  r1 <- M[r4]; goto 0ca
+0ca  b307c032c0000000  r15 <- r3 - 1; goto 0cb
+0cb  a201403300000000  r2 <- r2 + 1; goto 0cc
+0cc  0260200140000000  M[r2] <- r6; goto 005
+0cd  a100ca3380e00000  r1 <- r1 + 1; call 00e
+0ce  36080333c3e01000  test r6 - 4096; if C goto 03e else 0cf
+0cf  260cc03400010000  r9 <- r6 + 65536; goto 0d0
+0d0  0903503440000000  r6 <- M[r9]; goto 0d1
+0d1  a201403480000000  r2 <- r2 + 1; goto 0d2
+0d2  0260200140000000  M[r2] <- r6; goto 005
+0d3  a100ca3501100000  r1 <- r1 + 1; call 011
+0d4  b201403540000000  r2 <- r2 - 1; goto 0d5
+0d5  3608033583e01000  test r6 - 4096; if C goto 03e else 0d6
+0d6  260cc035c0010000  r9 <- r6 + 65536; goto 0d7
+0d7  0970200140000000  M[r9] <- r7; goto 005
+0d8  a100ca3640e00000  r1 <- r1 + 1; call 00e
+0d9  3608033683f00100  test r6 - 256; if C goto 03f else 0da
+0da  0060300140000000  out r6; goto 005
+0db  0408303700000000  io 4 0; goto 0dc
+0dc  05083036c0080000  io 5 0; goto 0db; task
+0dd  100e403780011940  r12 <- 72000; goto 0de
+0de  100ec037c0000026  r13 <- 38; goto 0df
+0df  0c07503800000000  r14 <- M[r12]; goto 0e0
+0e0  02e0303840000000  io 2 r14; goto 0e1
+0e1  ac06403880000000  r12 <- r12 + 1; goto 0e2
+0e2  0c075038c0000000  r14 <- M[r12]; goto 0e3
+0e3  02e0303900000000  io 2 r14; goto 0e4
+0e4  3d0ec1394e600002  r13 <- r13 - 2; if Z goto 0e6 else 0e5
+0e5  ac064037c0080000  r12 <- r12 + 1; goto 0df; task
+0e6  ac064039c0000000  r12 <- r12 + 1; goto 0e7
+0e7  100ec03a00000026  r13 <- 38; goto 0e8
+0e8  3c08023a4ea19130  test r12 - 102704; if NZ goto 0ea else 0e9
+0e9  100e403a80011940  r12 <- 72000; goto 0ea
+0ea  03083037c0080000  io 3 0; goto 0df; task
+0eb  0808303b00011940  io 8 72000; goto 0ec
+0ec  100e403b40011966  r12 <- 72038; goto 0ed
+0ed  0000003b80000000  test r0; goto 0ee
+0ee  0000003d00000000  test r0; goto 0f4
+0ef  08c0303c00000000  io 8 r12; goto 0f0
+0f0  2c0e403c40000026  r12 <- r12 + 38; goto 0f1
+0f1  3c08023c8f319130  test r12 - 102704; if NZ goto 0f3 else 0f2
+0f2  100e403d00011940  r12 <- 72000; goto 0f4
+0f3  0000003d00000000  test r0; goto 0f4
+0f4  0000003d40000000  test r0; goto 0f5
+0f5  0908303bc0080000  io 9 0; goto 0ef; task
+                       .task 1 0db
+                       .task 2 0dd
+                       .task 3 0eb
+                       .data 70416 116
+                       .data 70417 114
+                       .data 70418 97
+                       .data 70419 112
+                       .data 70420 58
+                       .data 70421 32
+                       .data 70422 0
+                       .data 70423 32
+                       .data 70424 97
+                       .data 70425 116
+                       .data 70426 32
+                       .data 70427 0
+                       .data 70428 114
+                       .data 70429 97
+                       .data 70430 110
+                       .data 70431 32
+                       .data 70432 111
+                       .data 70433 102
+                       .data 70434 102
+                       .data 70435 32
+                       .data 70436 116
+                       .data 70437 104
+                       .data 70438 101
+                       .data 70439 32
+                       .data 70440 101
+                       .data 70441 110
+                       .data 70442 100
+                       .data 70443 32
+                       .data 70444 111
+                       .data 70445 102
+                       .data 70446 32
+                       .data 70447 116
+                       .data 70448 104
+                       .data 70449 101
+                       .data 70450 32
+                       .data 70451 112
+                       .data 70452 114
+                       .data 70453 111
+                       .data 70454 103
+                       .data 70455 114
+                       .data 70456 97
+                       .data 70457 109
+                       .data 70458 0
+                       .data 70459 117
+                       .data 70460 110
+                       .data 70461 107
+                       .data 70462 110
+                       .data 70463 111
+                       .data 70464 119
+                       .data 70465 110
+                       .data 70466 32
+                       .data 70467 105
+                       .data 70468 110
+                       .data 70469 115
+                       .data 70470 116
+                       .data 70471 114
+                       .data 70472 117
+                       .data 70473 99
+                       .data 70474 116
+                       .data 70475 105
+                       .data 70476 111
+                       .data 70477 110
+                       .data 70478 0
+                       .data 70479 109
+                       .data 70480 105
+                       .data 70481 115
+                       .data 70482 115
+                       .data 70483 105
+                       .data 70484 110
+                       .data 70485 103
+                       .data 70486 32
+                       .data 70487 111
+                       .data 70488 112
+                       .data 70489 101
+                       .data 70490 114
+                       .data 70491 97
+                       .data 70492 110
+                       .data 70493 100
+                       .data 70494 0
+                       .data 70495 106
+                       .data 70496 117
+                       .data 70497 109
+                       .data 70498 112
+                       .data 70499 32
+                       .data 70500 111
+                       .data 70501 117
+                       .data 70502 116
+                       .data 70503 32
+                       .data 70504 111
+                       .data 70505 102
+                       .data 70506 32
+                       .data 70507 112
+                       .data 70508 114
+                       .data 70509 111
+                       .data 70510 103
+                       .data 70511 114
+                       .data 70512 97
+                       .data 70513 109
+                       .data 70514 0
+                       .data 70515 115
+                       .data 70516 116
+                       .data 70517 97
+                       .data 70518 99
+                       .data 70519 107
+                       .data 70520 32
+                       .data 70521 111
+                       .data 70522 118
+                       .data 70523 101
+                       .data 70524 114
+                       .data 70525 102
+                       .data 70526 108
+                       .data 70527 111
+                       .data 70528 119
+                       .data 70529 0
+                       .data 70530 115
+                       .data 70531 116
+                       .data 70532 97
+                       .data 70533 99
+                       .data 70534 107
+                       .data 70535 32
+                       .data 70536 117
+                       .data 70537 110
+                       .data 70538 100
+                       .data 70539 101
+                       .data 70540 114
+                       .data 70541 102
+                       .data 70542 108
+                       .data 70543 111
+                       .data 70544 119
+                       .data 70545 0
+                       .data 70546 110
+                       .data 70547 111
+                       .data 70548 32
+                       .data 70549 115
+                       .data 70550 117
+                       .data 70551 99
+                       .data 70552 104
+                       .data 70553 32
+                       .data 70554 108
+                       .data 70555 111
+                       .data 70556 99
+                       .data 70557 97
+                       .data 70558 108
+                       .data 70559 0
+                       .data 70560 110
+                       .data 70561 111
+                       .data 70562 116
+                       .data 70563 32
+                       .data 70564 101
+                       .data 70565 110
+                       .data 70566 111
+                       .data 70567 117
+                       .data 70568 103
+                       .data 70569 104
+                       .data 70570 32
+                       .data 70571 97
+                       .data 70572 114
+                       .data 70573 103
+                       .data 70574 117
+                       .data 70575 109
+                       .data 70576 101
+                       .data 70577 110
+                       .data 70578 116
+                       .data 70579 115
+                       .data 70580 0
+                       .data 70581 116
+                       .data 70582 111
+                       .data 70583 111
+                       .data 70584 32
+                       .data 70585 109
+                       .data 70586 97
+                       .data 70587 110
+                       .data 70588 121
+                       .data 70589 32
+                       .data 70590 110
+                       .data 70591 101
+                       .data 70592 115
+                       .data 70593 116
+                       .data 70594 101
+                       .data 70595 100
+                       .data 70596 32
+                       .data 70597 99
+                       .data 70598 97
+                       .data 70599 108
+                       .data 70600 108
+                       .data 70601 115
+                       .data 70602 0
+                       .data 70603 114
+                       .data 70604 101
+                       .data 70605 116
+                       .data 70606 117
+                       .data 70607 114
+                       .data 70608 110
+                       .data 70609 32
+                       .data 70610 119
+                       .data 70611 105
+                       .data 70612 116
+                       .data 70613 104
+                       .data 70614 111
+                       .data 70615 117
+                       .data 70616 116
+                       .data 70617 32
+                       .data 70618 99
+                       .data 70619 97
+                       .data 70620 108
+                       .data 70621 108
+                       .data 70622 0
+                       .data 70623 100
+                       .data 70624 105
+                       .data 70625 118
+                       .data 70626 105
+                       .data 70627 115
+                       .data 70628 105
+                       .data 70629 111
+                       .data 70630 110
+                       .data 70631 32
+                       .data 70632 98
+                       .data 70633 121
+                       .data 70634 32
+                       .data 70635 122
+                       .data 70636 101
+                       .data 70637 114
+                       .data 70638 111
+                       .data 70639 0
+                       .data 70640 110
+                       .data 70641 111
+                       .data 70642 32
+                       .data 70643 115
+                       .data 70644 117
+                       .data 70645 99
+                       .data 70646 104
+                       .data 70647 32
+                       .data 70648 109
+                       .data 70649 101
+                       .data 70650 109
+                       .data 70651 111
+                       .data 70652 114
+                       .data 70653 121
+                       .data 70654 32
+                       .data 70655 97
+                       .data 70656 100
+                       .data 70657 100
+                       .data 70658 114
+                       .data 70659 101
+                       .data 70660 115
+                       .data 70661 115
+                       .data 70662 0
+                       .data 70663 110
+                       .data 70664 111
+                       .data 70665 116
+                       .data 70666 32
+                       .data 70667 97
+                       .data 70668 32
+                       .data 70669 99
+                       .data 70670 104
+                       .data 70671 97
+                       .data 70672 114
+                       .data 70673 97
+                       .data 70674 99
+                       .data 70675 116
+                       .data 70676 101
+                       .data 70677 114
+                       .data 70678 0
+                       .dmem 000 0 04b
+                       .dmem 001 0 04c
+                       .dmem 002 0 04e
+                       .dmem 003 0 051
+                       .dmem 004 0 063
+                       .dmem 005 0 082
+                       .dmem 006 0 08d
+                       .dmem 007 0 08f
+                       .dmem 008 0 093
+                       .dmem 009 0 096
+                       .dmem 00a 0 099
+                       .dmem 00b 0 09d
+                       .dmem 00c 0 0a0
+                       .dmem 00d 0 05d
+                       .dmem 00e 0 061
+                       .dmem 00f 0 0aa
+                       .dmem 010 0 0af
+                       .dmem 011 0 0b5
+                       .dmem 012 0 0c3
+                       .dmem 013 0 06a
+                       .dmem 014 0 06b
+                       .dmem 015 0 054
+                       .dmem 016 0 057
+                       .dmem 017 0 05a
+                       .dmem 018 0 0cd
+                       .dmem 019 0 0d3
+                       .dmem 01a 0 0d8
+                       .dmem 01b 0 034
+                       .dmem 01c 0 034
+                       .dmem 01d 0 034
+                       .dmem 01e 0 034
+                       .dmem 01f 0 034
+                       .dmem 020 0 034

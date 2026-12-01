@@ -1,0 +1,11 @@
+# ws2812.pio-run: the Pico SDK's own ws2812.pio (pico_status_led), as its
+# ws2812_program_init sets it up: side-set on the pin, out shifting left,
+# autopull at 24 bits. One 24-bit colour, 0xa50f3c, shifted in from the
+# top: the program's comments give a 1 as T1 + T2 = 6 cycles high and T3 =
+# 4 low, a 0 as T1 = 3 high and T2 + T3 = 7 low.
+load build/ws2812.piohex
+sm 0 program=ws2812 sideset_base=2 out_shift=left autopull=24
+tx 0 0xa50f3c00
+start 0
+trace 4
+run 250

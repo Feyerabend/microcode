@@ -1,0 +1,10 @@
+; stream.pio: the CPU as the sequencer, PIO as the microcode engine.
+;
+; The state machine's whole program is one instruction: take the next 16
+; bits from the TX FIFO and execute them. Two instructions to a FIFO word.
+; Whatever the CPU writes, the machine does, a cycle at a time.
+
+.program stream
+.wrap_target
+    out exec, 16
+.wrap

@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="900" height="330" fill="#fbfaf7"/>
+<text x="450" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 16: the flip-flop, ten gates: a gated latch open while clk is 0, and one open while it is 1</text>
+<rect x="150" y="52" width="260" height="222" rx="6" fill="#f1eee6" stroke="#d9d5cb" stroke-width="1"/>
+<rect x="450" y="52" width="260" height="222" rx="6" fill="#f1eee6" stroke="#d9d5cb" stroke-width="1"/>
+<text x="280" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65" font-weight="normal">master: follows D while clk is 0</text>
+<text x="580" y="70" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="middle" fill="#6b6a65" font-weight="normal">slave: follows the master while clk is 1</text>
+<path d="M 90 175 L 120 190 L 90 205 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="123.5" cy="190" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="127" y1="190" x2="130" y2="190" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="108" y="169" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">nD</text>
+<path d="M 190 90 L 208 90 A 15 15 0 0 1 208 120 L 190 120 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="226.5" cy="105" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="230" y1="105" x2="230" y2="105" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="208" y="84" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">ms</text>
+<path d="M 190 190 L 208 190 A 15 15 0 0 1 208 220 L 190 220 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="226.5" cy="205" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="230" y1="205" x2="230" y2="205" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="208" y="184" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">mr</text>
+<path d="M 320 90 L 338 90 A 15 15 0 0 1 338 120 L 320 120 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="356.5" cy="105" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="360" y1="105" x2="360" y2="105" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="338" y="84" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">m</text>
+<path d="M 320 190 L 338 190 A 15 15 0 0 1 338 220 L 320 220 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="356.5" cy="205" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="360" y1="205" x2="360" y2="205" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="338" y="184" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">mn</text>
+<path d="M 490 90 L 508 90 A 15 15 0 0 1 508 120 L 490 120 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="526.5" cy="105" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="530" y1="105" x2="530" y2="105" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="508" y="84" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">ss</text>
+<path d="M 490 190 L 508 190 A 15 15 0 0 1 508 220 L 490 220 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="526.5" cy="205" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="530" y1="205" x2="530" y2="205" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="508" y="184" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">sr</text>
+<path d="M 620 90 L 638 90 A 15 15 0 0 1 638 120 L 620 120 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="656.5" cy="105" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="660" y1="105" x2="660" y2="105" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="638" y="84" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">Q</text>
+<path d="M 620 190 L 638 190 A 15 15 0 0 1 638 220 L 620 220 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="656.5" cy="205" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="660" y1="205" x2="660" y2="205" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="638" y="184" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">Qn</text>
+<path d="M 90 280 L 120 295 L 90 310 Z" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<circle cx="123.5" cy="295" r="3.5" fill="#fbfaf7" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="127" y1="295" x2="130" y2="295" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="108" y="274" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">nclk</text>
+<text x="22" y="103" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="start" fill="#1d1d1b" font-weight="bold">D</text>
+<path d="M 36 98 L 190 98" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 60 98 L 60 190 L 90 190" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="60" cy="98" r="2.6" fill="#1d1d1b"/>
+<path d="M 130 190 L 150 190 L 150 198 L 190 198" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="22" y="299" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="start" fill="#1d1d1b" font-weight="bold">clk</text>
+<path d="M 50 295 L 90 295" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 70 295 L 70 316 L 470 316 L 470 212 L 490 212" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="70" cy="295" r="2.6" fill="#1d1d1b"/>
+<path d="M 470 230 L 470 112 L 490 112" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="470" cy="212" r="2.6" fill="#1d1d1b"/>
+<path d="M 130 295 L 170 295 L 170 212 L 190 212" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 170 212 L 170 112 L 190 112" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="170" cy="212" r="2.6" fill="#1d1d1b"/>
+<text x="140" y="290" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">nclk</text>
+<path d="M 230 105 L 320 98" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 230 205 L 320 198" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 530 105 L 620 98" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 530 205 L 620 198" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 360 105 L 368 105 L 308 212 L 308 212 L 320 212" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="368" cy="105" r="2.6" fill="#1d1d1b"/>
+<path d="M 360 205 L 368 205 L 308 112 L 308 112 L 320 112" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="368" cy="205" r="2.6" fill="#1d1d1b"/>
+<path d="M 660 105 L 668 105 L 608 212 L 608 212 L 620 212" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="668" cy="105" r="2.6" fill="#1d1d1b"/>
+<path d="M 660 205 L 668 205 L 608 112 L 608 112 L 620 112" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<circle cx="668" cy="205" r="2.6" fill="#1d1d1b"/>
+<path d="M 368 105 L 455 105 L 455 98 L 490 98" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 368 205 L 440 205 L 440 198 L 490 198" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 668 105 L 760 105" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 668 205 L 760 205" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="768" y="110" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="start" fill="#1d1d1b" font-weight="bold">Q</text>
+<text x="768" y="210" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="start" fill="#1d1d1b" font-weight="bold">Qn</text>
+<text x="780" y="160" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">setup 3, hold 1,</text>
+<text x="780" y="175" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">clock-to-Q 3</text>
+</svg>

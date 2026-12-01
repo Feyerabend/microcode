@@ -1,0 +1,28 @@
+variant: 128-130 in the host
+  test           bytecodes  escapes  in microcode   cycles
+  testFib            23674     3947         83.3%   203200
+  testSum            14016     1003         92.8%   135128
+  testGcd               71       12         83.1%      637
+  testMax               23        5         78.3%      205
+  testTak            20796     3467         83.3%   180661
+  testSquares          120       22         81.7%     1039
+  testCounter          719       54         92.5%     6646
+  testIdentity          16        5         68.8%      117
+  testNegative           6        1         83.3%       50
+  all                59441     8516         85.7%   527683
+  escapes: sends 3714, returns 3723, special sends 8, arithmetic 12, extended 1059, other 0
+
+blue.ma: 128-130 in microcode
+  test           bytecodes  escapes  in microcode   cycles
+  testFib            23674     3947         83.3%   203200
+  testSum            14016        3        100.0%   143128
+  testGcd               71        9         87.3%      661
+  testMax               23        5         78.3%      205
+  testTak            20796     3467         83.3%   180661
+  testSquares          120       16         86.7%     1087
+  testCounter          719        4         99.4%     6996
+  testIdentity          16        5         68.8%      117
+  testNegative           6        1         83.3%       50
+  all                59441     7457         87.5%   536105
+  escapes: sends 3714, returns 3723, special sends 8, arithmetic 12, extended 0, other 0
+

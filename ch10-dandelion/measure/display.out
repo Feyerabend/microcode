@@ -1,0 +1,16 @@
+program      scheduler display     emulator    late  longest wait
+fib          priority  microcode      38.4%       0            23
+fib          rounds    microcode      80.0%  402763           701
+fib          priority  hardware       97.3%       0            23
+fib          rounds    hardware       97.3%       0            14
+enkel-sieve  priority  microcode      38.4%       0            16
+enkel-sieve  rounds    microcode      80.0%   16060           701
+enkel-sieve  priority  hardware       97.3%       0            12
+enkel-sieve  rounds    hardware       97.3%       0            14
+
+the emulator without '; task' at the fetch, hardware display:
+program      scheduler  emulator    late  longest wait
+fib          priority     100.0%  475342       2802048
+fib          rounds        97.3%       0            14
+enkel-sieve  priority      99.3%   15049         19443
+enkel-sieve  rounds        97.3%       0            14

@@ -1,0 +1,45 @@
+test           instructions   cycles per instr.
+test-fib              21701   334444       15.4
+test-len               2121    35334       16.7
+test-rev                255     4543       17.8
+test-app                 94     1645       17.5
+test-sum              23021   373443       16.2
+test-mem                213     3689       17.3
+test-biggest            133     1470       11.1
+test-count              109     1174       10.8
+test-both                22      385       17.5
+test-either              10      211       21.1
+test-tak              19930   311132       15.6
+test-pairs               56      859       15.3
+test-negative             6      104       17.3
+all                   67671  1068433       15.8
+
+instruction     count  share   each  of time
+LREF            23718  35.0%    9.0    20.0%
+CALL             4384   6.5%   39.6    16.2%
+JMPNIL           5990   8.9%   22.4    12.6%
+TAILCALL         1588   2.3%   78.8    11.7%
+GFUNC            5972   8.8%   20.0    11.2%
+RET              4397   6.5%   19.0     7.8%
+LT               4833   7.1%   11.0     5.0%
+FIX              3974   5.9%   11.0     4.1%
+ADD              1987   2.9%   11.0     2.0%
+SUB              1976   2.9%   11.0     2.0%
+CONS             1148   1.7%   17.0     1.8%
+SUB1             2427   3.6%    7.0     1.6%
+CDR              1129   1.7%   11.0     1.2%
+CAR              1038   1.5%   11.0     1.1%
+NOT              1733   2.6%    6.0     1.0%
+CONSP            1140   1.7%    5.0     0.5%
+ADD1              100   0.1%    7.0     0.1%
+JMP                15   0.0%   20.0     0.0%
+LSET               23   0.0%    9.0     0.0%
+CONST               9   0.0%   20.0     0.0%
+DUP                21   0.0%    6.0     0.0%
+POP                28   0.0%    3.0     0.0%
+GT                  7   0.0%   11.0     0.0%
+GE                  7   0.0%   11.0     0.0%
+PUSHNIL            17   0.0%    4.0     0.0%
+EQ                  7   0.0%    8.0     0.0%
+JMPNIL-KEEP         2   0.0%   23.0     0.0%
+JMPT-KEEP           1   0.0%   23.0     0.0%

@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="470" viewBox="0 0 900 470"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="900" height="470" fill="#fbfaf7"/>
+<text x="450" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 14: 0 + 0 becomes 15 + 1 at time 100, in the 4-bit ripple adder</text>
+<line x1="186" y1="50" x2="186" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="186" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">100</text>
+<line x1="252" y1="50" x2="252" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="252" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">101</text>
+<line x1="318" y1="50" x2="318" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="318" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">102</text>
+<line x1="384" y1="50" x2="384" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="384" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">103</text>
+<line x1="450" y1="50" x2="450" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="450" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">104</text>
+<line x1="516" y1="50" x2="516" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="516" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">105</text>
+<line x1="582" y1="50" x2="582" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="582" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">106</text>
+<line x1="648" y1="50" x2="648" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="648" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">107</text>
+<line x1="714" y1="50" x2="714" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="714" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">108</text>
+<line x1="780" y1="50" x2="780" y2="432" stroke="#d9d5cb" stroke-width="1"/>
+<text x="780" y="448" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">109</text>
+<text x="842" y="448" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="end" fill="#6b6a65" font-weight="normal">time</text>
+<text x="30" y="75" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">A[3..0]</text>
+<path d="M 120 60 L 181 60 L 186 70 L 181 80 L 120 80" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 846 60 L 191 60 L 186 70 L 191 80 L 846 80" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="153.0" y="74" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">0</text>
+<text x="516.0" y="74" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">f</text>
+<text x="30" y="111" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">B[3..0]</text>
+<path d="M 120 96 L 181 96 L 186 106 L 181 116 L 120 116" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<path d="M 846 96 L 191 96 L 186 106 L 191 116 L 846 116" fill="none" stroke="#1d1d1b" stroke-width="1.2"/>
+<text x="153.0" y="110" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">0</text>
+<text x="516.0" y="110" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">1</text>
+<text x="30" y="153" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">S[0]</text>
+<path d="M 120 158 L 846 158" fill="none" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="30" y="193" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#b5532c" font-weight="normal">S[1]</text>
+<path d="M 120 198 L 318 198 L 318 178 L 384 178 L 384 198 L 846 198" fill="none" stroke="#b5532c" stroke-width="1.6"/>
+<text x="351.0" y="174" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="middle" fill="#b5532c" font-weight="normal">wrong</text>
+<text x="30" y="233" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#b5532c" font-weight="normal">S[2]</text>
+<path d="M 120 238 L 318 238 L 318 218 L 516 218 L 516 238 L 846 238" fill="none" stroke="#b5532c" stroke-width="1.6"/>
+<text x="417.0" y="214" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="middle" fill="#b5532c" font-weight="normal">wrong</text>
+<text x="30" y="273" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#b5532c" font-weight="normal">S[3]</text>
+<path d="M 120 278 L 318 278 L 318 258 L 648 258 L 648 278 L 846 278" fill="none" stroke="#b5532c" stroke-width="1.6"/>
+<text x="483.0" y="254" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="middle" fill="#b5532c" font-weight="normal">wrong</text>
+<text x="30" y="313" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">c1</text>
+<path d="M 120 318 L 318 318 L 318 298 L 846 298" fill="none" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="30" y="353" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">c2</text>
+<path d="M 120 358 L 450 358 L 450 338 L 846 338" fill="none" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="30" y="393" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">c3</text>
+<path d="M 120 398 L 582 398 L 582 378 L 846 378" fill="none" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="30" y="433" font-family="Menlo, Consolas, monospace" font-size="12" text-anchor="start" fill="#1d1d1b" font-weight="normal">cout</text>
+<path d="M 120 438 L 714 438 L 714 418 L 846 418" fill="none" stroke="#1d1d1b" stroke-width="1.6"/>
+<text x="870" y="464" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="end" fill="#b5532c" font-weight="normal">the sum reads 14 at 102 and is right at 107; the carry out at 108</text>
+</svg>

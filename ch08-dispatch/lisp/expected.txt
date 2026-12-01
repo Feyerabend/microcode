@@ -1,0 +1,13 @@
+test-fib 610
+test-len 100
+test-rev (10 9 8 7 6 5 4 3 2 1)
+test-app (1 2 3 A B C)
+test-sum 500500
+test-mem (7 8 9)
+test-biggest 535
+test-count (0 1 2 3 4 5)
+test-both (T)
+test-either X
+test-tak 5
+test-pairs ((1 . -1) (2 . -2) (3 . -3))
+test-negative 205

@@ -1,0 +1,2 @@
+.dispatch default nowhere
+halt

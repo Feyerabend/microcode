@@ -1,0 +1,12 @@
+# What Balloon itself gives for each test of Bench.st: checked by
+# Balloon's TestRunner (see tests/balloon.sh), and used as the expected
+# output of the microcoded machine.
+Bench testFib ==> 610
+Bench testSum ==> 500500
+Bench testGcd ==> 21
+Bench testMax ==> 9
+Bench testTak ==> 5
+Bench testSquares ==> (1 4 9 16 25 36 )
+Bench testCounter ==> 1275
+Bench testIdentity ==> true
+Bench testNegative ==> 205

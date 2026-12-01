@@ -1,0 +1,38 @@
+CC ?= cc
+CFLAGS ?= -std=c99 -Wall -Wextra -O2
+MICRO := $(patsubst samples/%.ma,build/%.hex,$(wildcard samples/*.ma))
+
+# The cases of the suite that use the heap or CALLI, versions 3 and 4 of
+# the specification, which this machine does not implement. Found from
+# the cases themselves, as grow/ch24-metal does, so the list cannot drift.
+LATER := $(shell grep -l -E '^\s*[A-Za-z_]*:?\s*(NEW|GETF|SETF|LEN|CALLI)\b|\.word (2[7-9]|3[01])' \
+             macro/suite/*.asm | xargs -n1 basename | sed 's/\.asm$$//' | paste -sd, -)
+
+all: micro $(MICRO) build/star.vm build/forever.vm
+
+micro: micro.c
+	$(CC) $(CFLAGS) -o $@ micro.c
+
+build/%.hex: samples/%.ma masm.py
+	@mkdir -p build
+	python3 masm.py $< $@
+
+build/%.vm: tests/prog/%.asm macro/asm.py
+	@mkdir -p build
+	cd macro && python3 asm.py ../$< ../$@
+
+test: all
+	./micro build/mul.hex r0=13 r1=11 | diff -u tests/mul-13x11.out -
+	./micro -t build/interp.hex build/star.vm 2>&1 | diff -u tests/star.trace -
+	./micro -d build/interp.hex | diff -u tests/interp.list -
+	bash tests/roundtrip.sh
+	cd macro && python3 conform.py --known $(LATER) ../micro ../build/interp.hex
+	python3 tests/samples.py
+	sh tests/errors.sh
+	@echo "ch05: ok"
+
+clean:
+	rm -rf micro build
+
+.PHONY: all test clean
+SHELL := /bin/bash

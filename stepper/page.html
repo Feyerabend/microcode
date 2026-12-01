@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>micro stepper</title>
+<style>
+:root {
+  --bg: #fbfaf7; --panel: #ffffff; --ink: #1d1d1b; --muted: #6b6a65; --line: #e3e0d8;
+  --accent: #b5532c; --hi: #fff1c9; --changed: #d9efe0; --task1: #e4ecfb; --task2: #f6e4f3; --task3: #e2f3ef;
+  --mono: ui-monospace, "SF Mono", Menlo, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #17181a; --panel: #1f2023; --ink: #e8e6e1; --muted: #9a978f; --line: #34353a;
+    --accent: #e08a5f; --hi: #4a3f1c; --changed: #1f3d2a; --task1: #22304a; --task2: #3c2338; --task3: #1d3a34;
+  }
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+       font: 15px/1.45 system-ui, -apple-system, "Segoe UI", sans-serif; }
+header { padding: 14px 16px 6px; display: flex; flex-wrap: wrap; gap: 10px 16px; align-items: baseline; }
+h1 { font-size: 20px; margin: 0; letter-spacing: -0.01em; }
+h1 span { color: var(--muted); font-weight: 400; }
+.controls { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; padding: 6px 16px 10px; }
+select, button, input[type=range] { font: inherit; }
+select, button { background: var(--panel); color: var(--ink); border: 1px solid var(--line);
+                 border-radius: 6px; padding: 5px 10px; cursor: pointer; }
+button:hover, select:hover { border-color: var(--accent); }
+#where { font-family: var(--mono); color: var(--muted); min-width: 14ch; }
+#slider { flex: 1 1 200px; accent-color: var(--accent); }
+#about { padding: 0 16px 10px; color: var(--muted); max-width: 80ch; }
+main { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); gap: 12px; padding: 0 16px 16px; }
+@media (max-width: 860px) { main { grid-template-columns: 1fr; } }
+section { background: var(--panel); border: 1px solid var(--line); border-radius: 8px; padding: 10px 12px; min-width: 0; }
+section h2 { font-size: 12px; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin: 0 0 6px; font-weight: 600; }
+#listing { font-family: var(--mono); font-size: 12.5px; height: 520px; overflow: auto; white-space: pre; }
+#listing div { padding: 0 4px; border-radius: 3px; }
+#listing .cur { background: var(--hi); }
+#listing .addr { color: var(--muted); }
+.side { display: grid; gap: 12px; align-content: start; }
+table { border-collapse: collapse; font-family: var(--mono); font-size: 13px; width: 100%; }
+td { padding: 2px 6px; border-bottom: 1px solid var(--line); }
+td.k { color: var(--muted); width: 1%; white-space: nowrap; }
+#word { font-family: var(--mono); font-size: 13px; overflow-x: auto; }
+#word .text { margin-bottom: 6px; white-space: pre-wrap; }
+#regs { display: grid; grid-template-columns: repeat(auto-fill, minmax(120px, 1fr)); gap: 2px 10px;
+        font-family: var(--mono); font-size: 13px; }
+#regs div { padding: 1px 4px; border-radius: 3px; }
+#regs .changed { background: var(--changed); }
+#status { font-family: var(--mono); font-size: 13px; margin-top: 6px; color: var(--muted); }
+#out { font-family: var(--mono); font-size: 13px; white-space: pre-wrap; min-height: 2.5em; max-height: 160px; overflow: auto; }
+#out .err { color: var(--accent); }
+.task1 { background: var(--task1); } .task2 { background: var(--task2); } .task3 { background: var(--task3); }
+footer { padding: 0 16px 20px; color: var(--muted); font-size: 13px; max-width: 90ch; }
+</style>
+</head>
+<body>
+<header>
+  <h1>micro <span>a stepper for the microprogrammed machine</span></h1>
+</header>
+<div class="controls">
+  <select id="demo" aria-label="example"></select>
+  <button id="first" title="the first cycle">|&lt;</button>
+  <button id="back" title="one cycle back">&lt;</button>
+  <button id="step" title="one cycle on">&gt;</button>
+  <button id="ten" title="ten cycles on">&gt;&gt;</button>
+  <button id="last" title="the last cycle">&gt;|</button>
+  <input id="slider" type="range" min="0" value="0" aria-label="cycle">
+  <span id="where"></span>
+</div>
+<p id="about">Loading the machine… (if this stays, open index.html, the built page: this one, page.html, is its source and needs a web server)</p>
+<noscript><p style="padding:0 16px;color:#b5532c">The stepper is a script: open this file
+in a web browser with JavaScript on (a preview pane may not run scripts).</p></noscript>
+<main>
+  <section>
+    <h2>Control store</h2>
+    <div id="listing"></div>
+  </section>
+  <div class="side">
+    <section>
+      <h2>This microword</h2>
+      <div id="word"></div>
+    </section>
+    <section>
+      <h2>Registers</h2>
+      <div id="regs"></div>
+      <div id="status"></div>
+    </section>
+    <section>
+      <h2>Output</h2>
+      <div id="out"></div>
+    </section>
+  </div>
+</main>
+<footer>
+  The machine here is <code>ch10-dandelion/micro.c</code>, unchanged, compiled to WebAssembly.
+  Each example runs it once with <code>-t</code>; the page then steps through its trace,
+  forward and back, and rebuilds the registers from what each cycle wrote.
+</footer>
+<script type="module" src="app.js"></script>
+</body>
+</html>

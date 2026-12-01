@@ -1,0 +1,12 @@
+at 0 set clk 0
+at 0 set D 1
+at 10 print q
+at 20 set clk 1
+at 30 set clk 0
+at 40 set D 0
+at 50 print q
+at 60 set clk 1
+at 70 print q
+at 80 set clk 0
+at 90 set D 1
+at 100 print q

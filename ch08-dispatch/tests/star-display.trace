@@ -1,0 +1,186 @@
+       1 0 000  r2 <- 69631; goto 001                    ....  r2=00010fff
+       2 0 001  r15 <- 69631; goto 002                   ....  r15=00010fff
+       3 0 002  r3 <- 69632; goto 003                    ....  r3=00011000
+       4 0 003  r4 <- 69888; goto 004                    ....  r4=00011100
+       5 0 004  r1 <- 0; goto 005                        Z...  r1=00000000
+       6 0 005  r5 <- r1 - r0; if C goto 033 else 006; task .N..  r5=fffffff9
+       7 1 0db  io 4 0; goto 0dc                         Z...
+       8 1 0dc  io 5 0; goto 0db; task                   Z...
+       9 2 0dd  r12 <- 72000; goto 0de                   ....  r12=00011940
+      10 2 0de  r13 <- 38; goto 0df                      ....  r13=00000026
+      11 2 0df  r14 <- M[r12]; goto 0e0                  Z...  r14=00000000
+      12 2 0e0  io 2 r14; goto 0e1                       Z...
+      13 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011941
+      14 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000001
+      15 2 0e3  io 2 r14; goto 0e4                       ....
+      16 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000024
+      17 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011942
+      18 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000002
+      19 2 0e0  io 2 r14; goto 0e1                       ....
+      20 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011943
+      21 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000003
+      22 2 0e3  io 2 r14; goto 0e4                       ....
+      23 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000022
+      24 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011944
+      25 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000004
+      26 2 0e0  io 2 r14; goto 0e1                       ....
+      27 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011945
+      28 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000005
+      29 2 0e3  io 2 r14; goto 0e4                       ....
+      30 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000020
+      31 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011946
+      32 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000006
+      33 2 0e0  io 2 r14; goto 0e1                       ....
+      34 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011947
+      35 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000007
+      36 2 0e3  io 2 r14; goto 0e4                       ....
+      37 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=0000001e
+      38 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011948
+      39 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000008
+      40 2 0e0  io 2 r14; goto 0e1                       ....
+      41 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011949
+      42 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000009
+      43 2 0e3  io 2 r14; goto 0e4                       ....
+      44 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=0000001c
+      45 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=0001194a
+      46 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=0000000a
+      47 2 0e0  io 2 r14; goto 0e1                       ....
+      48 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=0001194b
+      49 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=0000000b
+      50 2 0e3  io 2 r14; goto 0e4                       ....
+      51 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=0000001a
+      52 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=0001194c
+      53 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=0000000c
+      54 2 0e0  io 2 r14; goto 0e1                       ....
+      55 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=0001194d
+      56 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=0000000d
+      57 2 0e3  io 2 r14; goto 0e4                       ....
+      58 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000018
+      59 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=0001194e
+      60 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=0000000e
+      61 2 0e0  io 2 r14; goto 0e1                       ....
+      62 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=0001194f
+      63 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=0000000f
+      64 2 0e3  io 2 r14; goto 0e4                       ....
+      65 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000016
+      66 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011950
+      67 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000010
+      68 2 0e0  io 2 r14; goto 0e1                       ....
+      69 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011951
+      70 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000011
+      71 2 0e3  io 2 r14; goto 0e4                       ....
+      72 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000014
+      73 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011952
+      74 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000012
+      75 2 0e0  io 2 r14; goto 0e1                       ....
+      76 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011953
+      77 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000013
+      78 2 0e3  io 2 r14; goto 0e4                       ....
+      79 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000012
+      80 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011954
+      81 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000014
+      82 2 0e0  io 2 r14; goto 0e1                       ....
+      83 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011955
+      84 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000015
+      85 2 0e3  io 2 r14; goto 0e4                       ....
+      86 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000010
+      87 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011956
+      88 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000016
+      89 2 0e0  io 2 r14; goto 0e1                       ....
+      90 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011957
+      91 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000017
+      92 2 0e3  io 2 r14; goto 0e4                       ....
+      93 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=0000000e
+      94 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011958
+      95 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000018
+      96 2 0e0  io 2 r14; goto 0e1                       ....
+      97 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011959
+      98 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000019
+      99 2 0e3  io 2 r14; goto 0e4                       ....
+     100 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=0000000c
+     101 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=0001195a
+     102 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=0000001a
+     103 2 0e0  io 2 r14; goto 0e1                       ....
+     104 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=0001195b
+     105 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=0000001b
+     106 2 0e3  io 2 r14; goto 0e4                       ....
+     107 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=0000000a
+     108 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=0001195c
+     109 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=0000001c
+     110 2 0e0  io 2 r14; goto 0e1                       ....
+     111 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=0001195d
+     112 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=0000001d
+     113 2 0e3  io 2 r14; goto 0e4                       ....
+     114 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000008
+     115 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=0001195e
+     116 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=0000001e
+     117 2 0e0  io 2 r14; goto 0e1                       ....
+     118 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=0001195f
+     119 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=0000001f
+     120 2 0e3  io 2 r14; goto 0e4                       ....
+     121 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000006
+     122 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011960
+     123 0 006  r9 <- M[r1]; dispatch @000:5:0:wc        ....  r9=00000001
+     124 0 04c  r1 <- r1 + 1; call 007                   ....  r1=00000001
+     125 0 007  test r1 - r0; if C goto 035 else 008     .N..
+     126 0 008  r10 <- M[r1]; goto 009                   ....  r10=00000028
+     127 0 009  r1 <- r1 + 1; ret                        ....  r1=00000002
+     128 0 04d  r6 <- b r10; goto 030                    ....  r6=00000028
+     129 0 030  test r2 - 69887; if Z goto 037 else 031  .N..
+     130 0 031  r2 <- r2 + 1; goto 032                   ....  r2=00011000
+     131 0 032  M[r2] <- r6; goto 005                    ....  M[69632]=00000028
+     132 0 005  r5 <- r1 - r0; if C goto 033 else 006; task .N..  r5=fffffffb
+     133 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000020
+     134 2 0e0  io 2 r14; goto 0e1                       ....
+     135 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011961
+     136 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000021
+     137 2 0e3  io 2 r14; goto 0e4                       ....
+     138 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000004
+     139 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011962
+     140 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000022
+     141 2 0e0  io 2 r14; goto 0e1                       ....
+     142 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011963
+     143 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000023
+     144 2 0e3  io 2 r14; goto 0e4                       ....
+     145 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   ..C.  r13=00000002
+     146 2 0e5  r12 <- r12 + 1; goto 0df; task           ....  r12=00011964
+     147 2 0df  r14 <- M[r12]; goto 0e0                  ....  r14=00000024
+     148 2 0e0  io 2 r14; goto 0e1                       ....
+     149 2 0e1  r12 <- r12 + 1; goto 0e2                 ....  r12=00011965
+     150 2 0e2  r14 <- M[r12]; goto 0e3                  ....  r14=00000025
+     151 2 0e3  io 2 r14; goto 0e4                       ....
+     152 2 0e4  r13 <- r13 - 2; if Z goto 0e6 else 0e5   Z.C.  r13=00000000
+     153 2 0e6  r12 <- r12 + 1; goto 0e7                 ....  r12=00011966
+     154 2 0e7  r13 <- 38; goto 0e8                      ....  r13=00000026
+     155 2 0e8  test r12 - 102704; if NZ goto 0ea else 0e9 .N..
+     156 2 0ea  io 3 0; goto 0df; task                   Z...
+     157 0 006  r9 <- M[r1]; dispatch @000:5:0:wc        ....  r9=00000001
+     158 0 04c  r1 <- r1 + 1; call 007                   ....  r1=00000003
+     159 0 007  test r1 - r0; if C goto 035 else 008     .N..
+     160 0 008  r10 <- M[r1]; goto 009                   ....  r10=00000002
+     161 0 009  r1 <- r1 + 1; ret                        ....  r1=00000004
+     162 0 04d  r6 <- b r10; goto 030                    ....  r6=00000002
+     163 0 030  test r2 - 69887; if Z goto 037 else 031  .N..
+     164 0 031  r2 <- r2 + 1; goto 032                   ....  r2=00011001
+     165 0 032  M[r2] <- r6; goto 005                    ....  M[69633]=00000002
+     166 0 005  r5 <- r1 - r0; if C goto 033 else 006; task .N..  r5=fffffffd
+     167 0 006  r9 <- M[r1]; dispatch @000:5:0:wc        ....  r9=00000002
+     168 0 04e  r1 <- r1 + 1; call 011                   ....  r1=00000005
+     169 0 011  test r2 - r15; if Z goto 038 else 012    ..C.
+     170 0 012  r7 <- M[r2]; goto 013                    ....  r7=00000002
+     171 0 013  r2 <- r2 - 1; goto 014                   ..C.  r2=00011000
+     172 0 014  test r2 - r15; if Z goto 038 else 015    ..C.
+     173 0 015  r6 <- M[r2]; ret                         ....  r6=00000028
+     174 0 04f  r6 <- r6 + r7; goto 050                  ....  r6=0000002a
+     175 0 050  M[r2] <- r6; goto 005                    ....  M[69632]=0000002a
+     176 0 005  r5 <- r1 - r0; if C goto 033 else 006; task .N..  r5=fffffffe
+     177 0 006  r9 <- M[r1]; dispatch @000:5:0:wc        ....  r9=0000001a
+     178 0 0d8  r1 <- r1 + 1; call 00e                   ....  r1=00000006
+     179 0 00e  test r2 - r15; if Z goto 038 else 00f    ..C.
+     180 0 00f  r6 <- M[r2]; goto 010                    ....  r6=0000002a
+     181 0 010  r2 <- r2 - 1; ret                        ..C.  r2=00010fff
+     182 0 0d9  test r6 - 256; if C goto 03f else 0da    .N..
+*     183 0 0da  out r6; goto 005                         ....
+     184 0 005  r5 <- r1 - r0; if C goto 033 else 006; task .N..  r5=ffffffff
+     185 0 006  r9 <- M[r1]; dispatch @000:5:0:wc        Z...  r9=00000000
+     186 0 04b  halt                                     ....

@@ -1,0 +1,15 @@
+# Made by running the code: never committed.
+*/micro
+*/gates
+*/switches
+__pycache__/
+.DS_Store
+*.dSYM/
+build/
+*/sim
+*/grow/sim
+stepper/micro.wasm
+stepper/demos.js
+
+# papers kept locally for reading, not published
+sources/

@@ -1,0 +1,90 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="330" viewBox="0 0 900 330"><defs><marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#1d1d1b"/></marker></defs><rect width="900" height="330" fill="#fbfaf7"/>
+<text x="450" y="28" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" text-anchor="middle" fill="#1d1d1b" font-weight="bold">Chapter 12: the SDK's ws2812.pio sends the colour 0xa50f3c, its pin from the simulator</text>
+<text x="60" y="62" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#6b6a65" font-weight="normal">all 250 cycles: 24 bits of 10 cycles, then the FIFO is empty and the stalled out holds the pin low</text>
+<rect x="808.8000000000001" y="68" width="31.200000000000003" height="30" rx="0" fill="#efece4" stroke="none" stroke-width="0"/>
+<path d="M 60 96 L 72.5 96 L 72.5 70 L 91.2 70 L 91.2 96 L 103.7 96 L 103.7 70 L 113.0 70 L 113.0 96 L 134.9 96 L 134.9 70 L 153.6 70 L 153.6 96 L 166.1 96 L 166.1 70 L 175.4 70 L 175.4 96 L 197.3 96 L 197.3 70 L 206.6 70 L 206.6 96 L 228.5 96 L 228.5 70 L 247.2 70 L 247.2 96 L 259.7 96 L 259.7 70 L 269.0 70 L 269.0 96 L 290.9 96 L 290.9 70 L 309.6 70 L 309.6 96 L 322.1 96 L 322.1 70 L 331.4 70 L 331.4 96 L 353.3 96 L 353.3 70 L 362.6 70 L 362.6 96 L 384.5 96 L 384.5 70 L 393.8 70 L 393.8 96 L 415.7 96 L 415.7 70 L 425.0 70 L 425.0 96 L 446.9 96 L 446.9 70 L 465.6 70 L 465.6 96 L 478.1 96 L 478.1 70 L 496.8 70 L 496.8 96 L 509.3 96 L 509.3 70 L 528.0 70 L 528.0 96 L 540.5 96 L 540.5 70 L 559.2 70 L 559.2 96 L 571.7 96 L 571.7 70 L 581.0 70 L 581.0 96 L 602.9 96 L 602.9 70 L 612.2 70 L 612.2 96 L 634.1 96 L 634.1 70 L 652.8 70 L 652.8 96 L 665.3 96 L 665.3 70 L 684.0 70 L 684.0 96 L 696.5 96 L 696.5 70 L 715.2 70 L 715.2 96 L 727.7 96 L 727.7 70 L 746.4 70 L 746.4 96 L 758.9 96 L 758.9 70 L 768.2 70 L 768.2 96 L 790.1 96 L 790.1 70 L 799.4 70 L 799.4 96 L 840.0 96" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<line x1="60.0" y1="102" x2="60.0" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="91.2" y1="102" x2="91.2" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="122.4" y1="102" x2="122.4" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="153.60000000000002" y1="102" x2="153.60000000000002" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="184.8" y1="102" x2="184.8" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="216.0" y1="102" x2="216.0" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="247.20000000000002" y1="102" x2="247.20000000000002" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="278.4" y1="102" x2="278.4" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="309.6" y1="102" x2="309.6" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="340.8" y1="102" x2="340.8" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="372.0" y1="102" x2="372.0" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="403.2" y1="102" x2="403.2" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="434.40000000000003" y1="102" x2="434.40000000000003" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="465.6" y1="102" x2="465.6" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="496.8" y1="102" x2="496.8" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="528.0" y1="102" x2="528.0" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="559.2" y1="102" x2="559.2" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="590.4" y1="102" x2="590.4" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="621.6" y1="102" x2="621.6" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="652.8000000000001" y1="102" x2="652.8000000000001" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="684.0" y1="102" x2="684.0" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="715.2" y1="102" x2="715.2" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="746.4" y1="102" x2="746.4" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="777.6" y1="102" x2="777.6" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<line x1="808.8000000000001" y1="102" x2="808.8000000000001" y2="108" stroke="#6b6a65" stroke-width="1"/>
+<text x="184.8" y="122" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">0xa5</text>
+<text x="434.40000000000003" y="122" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">0x0f</text>
+<text x="684.0" y="122" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#1d1d1b" font-weight="normal">0x3c</text>
+<text x="825.96" y="122" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="middle" fill="#6b6a65" font-weight="normal">stall</text>
+<text x="60" y="148" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#6b6a65" font-weight="normal">the first byte, 0xa5, a cycle at a time:</text>
+<line x1="60.0" y1="190" x2="60.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="108.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">1</text>
+<line x1="156.0" y1="190" x2="156.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="204.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">0</text>
+<line x1="252.0" y1="190" x2="252.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="300.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">1</text>
+<line x1="348.0" y1="190" x2="348.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="396.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">0</text>
+<line x1="444.0" y1="190" x2="444.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="492.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">0</text>
+<line x1="540.0" y1="190" x2="540.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="588.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">1</text>
+<line x1="636.0" y1="190" x2="636.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="684.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">0</text>
+<line x1="732.0" y1="190" x2="732.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<text x="780.0" y="180" font-family="Menlo, Consolas, monospace" font-size="14" text-anchor="middle" fill="#b5532c" font-weight="bold">1</text>
+<line x1="828.0" y1="190" x2="828.0" y2="244" stroke="#d9d5cb" stroke-width="1"/>
+<path d="M 60 226 L 98.4 226 L 98.4 200 L 156.0 200 L 156.0 226 L 194.4 226 L 194.4 200 L 223.2 200 L 223.2 226 L 290.4 226 L 290.4 200 L 348.0 200 L 348.0 226 L 386.4 226 L 386.4 200 L 415.2 200 L 415.2 226 L 482.4 226 L 482.4 200 L 511.2 200 L 511.2 226 L 578.4 226 L 578.4 200 L 636.0 200 L 636.0 226 L 674.4 226 L 674.4 200 L 703.2 200 L 703.2 226 L 770.4 226 L 770.4 200 L 828.0 200" fill="none" stroke="#1d1d1b" stroke-width="1.4"/>
+<text x="60.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">0</text>
+<text x="156.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">10</text>
+<text x="252.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">20</text>
+<text x="348.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">30</text>
+<text x="444.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">40</text>
+<text x="540.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">50</text>
+<text x="636.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">60</text>
+<text x="732.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">70</text>
+<text x="828.0" y="260" font-family="Menlo, Consolas, monospace" font-size="10" text-anchor="middle" fill="#6b6a65" font-weight="normal">80</text>
+<text x="836.0" y="264" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="10" text-anchor="start" fill="#6b6a65" font-weight="normal">cycle</text>
+<line x1="60.0" y1="286" x2="98.4" y2="286" stroke="#b5532c" stroke-width="1"/>
+<line x1="60.0" y1="282" x2="60.0" y2="290" stroke="#b5532c" stroke-width="1"/>
+<line x1="98.4" y1="282" x2="98.4" y2="290" stroke="#b5532c" stroke-width="1"/>
+<text x="79.2" y="302" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">T3</text>
+<line x1="98.4" y1="286" x2="127.2" y2="286" stroke="#b5532c" stroke-width="1"/>
+<line x1="98.4" y1="282" x2="98.4" y2="290" stroke="#b5532c" stroke-width="1"/>
+<line x1="127.2" y1="282" x2="127.2" y2="290" stroke="#b5532c" stroke-width="1"/>
+<text x="112.80000000000001" y="302" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">T1</text>
+<line x1="127.2" y1="286" x2="156.0" y2="286" stroke="#b5532c" stroke-width="1"/>
+<line x1="127.2" y1="282" x2="127.2" y2="290" stroke="#b5532c" stroke-width="1"/>
+<line x1="156.0" y1="282" x2="156.0" y2="290" stroke="#b5532c" stroke-width="1"/>
+<text x="141.6" y="302" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">T2</text>
+<line x1="156.0" y1="286" x2="194.4" y2="286" stroke="#b5532c" stroke-width="1"/>
+<line x1="156.0" y1="282" x2="156.0" y2="290" stroke="#b5532c" stroke-width="1"/>
+<line x1="194.4" y1="282" x2="194.4" y2="290" stroke="#b5532c" stroke-width="1"/>
+<text x="175.2" y="302" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">T3</text>
+<line x1="194.4" y1="286" x2="223.2" y2="286" stroke="#b5532c" stroke-width="1"/>
+<line x1="194.4" y1="282" x2="194.4" y2="290" stroke="#b5532c" stroke-width="1"/>
+<line x1="223.2" y1="282" x2="223.2" y2="290" stroke="#b5532c" stroke-width="1"/>
+<text x="208.8" y="302" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">T1</text>
+<line x1="223.2" y1="286" x2="252.0" y2="286" stroke="#b5532c" stroke-width="1"/>
+<line x1="223.2" y1="282" x2="223.2" y2="290" stroke="#b5532c" stroke-width="1"/>
+<line x1="252.0" y1="282" x2="252.0" y2="290" stroke="#b5532c" stroke-width="1"/>
+<text x="237.6" y="302" font-family="Menlo, Consolas, monospace" font-size="11" text-anchor="middle" fill="#b5532c" font-weight="normal">T2</text>
+<text x="268.0" y="290" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" text-anchor="start" fill="#6b6a65" font-weight="normal">the program's delays: each bit is T3 low, T1 high, then T2 high for a 1 or low for a 0</text>
+<text x="60" y="320" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" text-anchor="start" fill="#b5532c" font-weight="normal">a 1: 6 cycles up, 4 down;  a 0: 3 up, 7 down;  T1 = 3, T2 = 3, T3 = 4</text>
+</svg>

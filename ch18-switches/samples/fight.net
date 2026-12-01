@@ -1,0 +1,9 @@
+# two inverters on one node. When a and b differ, one pulls y up and the
+# other down: a fight, and y is x.
+input a
+input b
+output y
+pmos a vdd y
+nmos a y gnd
+pmos b vdd y
+nmos b y gnd

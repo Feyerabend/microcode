@@ -1,0 +1,24 @@
+   100  A[0] 1
+   100  A[1] 1
+   100  A[2] 1
+   100  A[3] 1
+   100  B[0] 1
+   101  f0_g 1
+   101  f1_p 1
+   101  f2_p 1
+   101  f3_p 1
+   102  c1 1
+   102  S[1] 1
+   102  S[2] 1
+   102  S[3] 1
+   103  S[1] 0
+   103  f1_t 1
+   104  c2 1
+   105  S[2] 0
+   105  f2_t 1
+   106  c3 1
+   107  S[3] 0
+   107  f3_t 1
+   108  cout 1
+   120  A=0xf B=0x1 S=0x0 cout=1
+settled at 108, 22 events; the last set, at 100: 8 later, 22 events, 3 outputs glitched
